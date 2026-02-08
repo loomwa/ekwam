@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="english">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport"content width=device width,initial scale="1.0"/>
+        <title>University student registration form</title>
+    </head>
+    <body>
+        <h1>Kabarak University Student Registration Form</h1>
+        <p>Please fill in the registration details below</p>
+        <form action="#"method="post">
+            <field set>
+                <legend><strong>Personal Information</strong></legend>
+
+                <label for="first name">first name</label><br><br/>
+                <input type="text" id="first name"name="first name"
+                place holder="e.g, Precious required"> <br><br>
+
+                <label for="last name"> lastname</label><br>
+                <input type="text"id="lastname"name="lastname"
+                place holder="e.g, Precious required"> <br><br/>
+
+                <label for="dob">Date of birth;</field></label><br/>
+                <input type="date" id="dob" name="date_of_birth" required/><br><br/>
+
+                <label>Gender:</label><br/>
+                <input type="radio" id="genderMale" name="gender" value="Male" required/>
+                <label for="genderMale">Male</label><br/>
+
+                <input type="radio" id="genderFemale" name="gender" value="Female"/>
+                <label for="genderFemale">Female</label><br/>
+
+                <input type="radio" id="genderOther" name="gender" value="Other"/>
+                <label for="genderOther">Other</label><br><br/>
+
+
+                <label for="nationalId" name="national_Id" placeholder="e.g., 12345678" required /><br><br/>
+
+</field>
+<br/>
+<!--Contact Infromation-->
+<fieldset>
+    <legend><strong>Contact Information</strong></legend>
+    <label for="email">Email Address</label><br/>
+    <input type="email" id="email" name="email" placeholder="e.g., kim@email.com" required/><br><br/>
+
+    <label for="phone">Phone Number:</label><br/>
+    <input type="tel" id="phone" name="phone" placeholder="e.g., +2547XXXXXXX" required/><br><br/>
+
+    <label for="address">Home Address</label><br/>
+    <textarea id="address" name="address" rows="4" placeholder="Enter your home address..." required></textarea><br><br/>
+
+    <label for="county"> County/Region:</label><br/>
+    <input type="text" id="county" name="county" placeholder="e.g., Nairobi" reguired/><br><br/>
+</fieldset>
+</fieldset>
+
+<fieldset>
+    <legend><strong> Academic Information</strong></legend>
+
+    <label for="admission">Admission Number (if availabale)</label><br/>
+    <input type="text" id="admission" name="admission number" placeholder="e.g. KABU/CS/2026/001" /><br/><br/>
+
+    <label for="faculty">Faculty School</label><br/>
+    <select id="faculty" name="faculty" required>
+        <option value="" selected disabled>--Select Faculty--</option>
+        <option value="School of Computing & IT">School of Computing & IT</option>
+        <option value="School of Business">School of Business</option>
+        <option value="School of Nursing">School of Nursiing & IT</option>
+        <option value="School of Education">School of Education</option>
+        <option value="School of Engineering">School of Engineering</option>
+        <option value="School of Law">School of Law</option>
+        <option value="School of arts and socisal sciences">School of arts and social sciences</option>
+    </select><br><br/>
+    <label for="programme">
+        programme
+    </label><br>
+    <select id="programme" name="programme" required>
+        <option value="" selected disabled>Selected Programme</option>
+        <option value="Bsc Computer science">Bsc Computer Science</option>
+        <option value="Bsc Information Technology">Bsc Information Technology</option>
+        <option value="Bcom">Bachelor of Commerce</option>
+        <option value="Bsc of Nursing">Bsc of Nursing</option>
+        <option value="BA Education">BA Education</option>
+        <option value="BEng">Bachelor of Engineering</option>
+        <option value="LLB">Bachelor of Law</option>
+
+    </select><br><br/>
+</fieldset>
+</form>
+    </body>
+</html>
